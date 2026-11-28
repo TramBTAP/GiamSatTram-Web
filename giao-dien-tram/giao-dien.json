@@ -1,7 +1,7 @@
 {
   "phienBan": 1,
-  "taoLuc": "2026-11-29 00:20:37",
-  "rong": 1694.0,
+  "taoLuc": "2026-11-29 01:03:18",
+  "rong": 1150.0,
   "cao": 661.0,
   "tiLe": 1.0,
   "nen": "nen.png",
@@ -637,28 +637,6 @@
       }
     },
     {
-      "ten": "BTX",
-      "loai": "chay",
-      "khung": [
-        1065.0,
-        116.0,
-        53.0,
-        192.0
-      ],
-      "anh": {}
-    },
-    {
-      "ten": "BTN",
-      "loai": "chay",
-      "khung": [
-        704.0,
-        84.0,
-        411.0,
-        55.0
-      ],
-      "anh": {}
-    },
-    {
       "ten": "CoiTron",
       "loai": "chay",
       "khung": [
@@ -680,8 +658,72 @@
       }
     },
     {
+      "ten": "BTX",
+      "loai": "hoathinh",
+      "khung": [
+        1065.0,
+        116.0,
+        53.0,
+        192.0
+      ],
+      "anh": {
+        "0": {
+          "tep": "anh/BTX__0.png",
+          "o": [
+            1061.0,
+            112.0,
+            61.0,
+            200.0
+          ]
+        },
+        "1": {
+          "tep": "anh/BTX__chay.png",
+          "o": [
+            1061.0,
+            112.0,
+            61.0,
+            200.0
+          ],
+          "soKhung": 8,
+          "chuKy": 480
+        }
+      }
+    },
+    {
+      "ten": "BTN",
+      "loai": "hoathinh",
+      "khung": [
+        704.0,
+        84.0,
+        411.0,
+        55.0
+      ],
+      "anh": {
+        "0": {
+          "tep": "anh/BTN__0.png",
+          "o": [
+            700.0,
+            80.0,
+            419.0,
+            63.0
+          ]
+        },
+        "1": {
+          "tep": "anh/BTN__chay.png",
+          "o": [
+            700.0,
+            80.0,
+            419.0,
+            63.0
+          ],
+          "soKhung": 8,
+          "chuKy": 480
+        }
+      }
+    },
+    {
       "ten": "CNhua",
-      "loai": "chay",
+      "loai": "hoathinh",
       "khung": [
         840.0,
         500.0,
@@ -689,20 +731,31 @@
         25.0
       ],
       "anh": {
-        "1": {
-          "tep": "anh/CNhua__1.png",
+        "0": {
+          "tep": "anh/CNhua__0.png",
           "o": [
-            841.0,
-            500.0,
-            18.0,
-            24.0
+            836.0,
+            496.0,
+            28.0,
+            33.0
           ]
+        },
+        "1": {
+          "tep": "anh/CNhua__chay.png",
+          "o": [
+            836.0,
+            496.0,
+            28.0,
+            33.0
+          ],
+          "soKhung": 8,
+          "chuKy": 480
         }
       }
     },
     {
       "ten": "CoiTron.QuatQuay1",
-      "loai": "quay",
+      "loai": "hoathinh",
       "khung": [
         344.0,
         383.0,
@@ -710,21 +763,32 @@
         58.0
       ],
       "anh": {
-        "1": {
-          "tep": "anh/CoiTron_QuatQuay1__1.png",
+        "0": {
+          "tep": "anh/CoiTron_QuatQuay1__0.png",
           "o": [
-            344.0,
-            383.0,
-            58.0,
-            58.0
+            340.0,
+            379.0,
+            66.0,
+            66.0
           ]
+        },
+        "1": {
+          "tep": "anh/CoiTron_QuatQuay1__chay.png",
+          "o": [
+            340.0,
+            379.0,
+            66.0,
+            66.0
+          ],
+          "soKhung": 8,
+          "chuKy": 480
         }
       },
       "theo": "CoiTron"
     },
     {
       "ten": "CoiTron.QuatQuay2",
-      "loai": "quay",
+      "loai": "hoathinh",
       "khung": [
         404.0,
         383.0,
@@ -732,14 +796,25 @@
         58.0
       ],
       "anh": {
-        "1": {
-          "tep": "anh/CoiTron_QuatQuay2__1.png",
+        "0": {
+          "tep": "anh/CoiTron_QuatQuay2__0.png",
           "o": [
-            404.0,
-            383.0,
-            58.0,
-            58.0
+            400.0,
+            379.0,
+            66.0,
+            66.0
           ]
+        },
+        "1": {
+          "tep": "anh/CoiTron_QuatQuay2__chay.png",
+          "o": [
+            400.0,
+            379.0,
+            66.0,
+            66.0
+          ],
+          "soKhung": 8,
+          "chuKy": 480
         }
       },
       "theo": "CoiTron"
