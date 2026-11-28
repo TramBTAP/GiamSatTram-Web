@@ -1,0 +1,2986 @@
+{
+  "bangMe": {
+    "khung": [
+      0.0,
+      661.0,
+      1694.0,
+      349.0
+    ],
+    "caoTieuDe": 24.0,
+    "coChu": 12.0,
+    "cot": [
+      {
+        "tieuDe": "Số phiếu",
+        "rong": 50.0,
+        "truong": "SoPhieu",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "TT Mẻ",
+        "rong": 50.0,
+        "truong": "TTMe",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "Tên Mác",
+        "rong": 100.0,
+        "truong": "MacBT",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "Thời gian",
+        "rong": 120.0,
+        "truong": "NgayThang",
+        "dinhDang": " {0:HH:mm:ss}"
+      },
+      {
+        "tieuDe": "G1(kg)",
+        "rong": 65.0,
+        "truong": "CL1",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "G2(kg)",
+        "rong": 65.0,
+        "truong": "CL2",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "G3(kg)",
+        "rong": 65.0,
+        "truong": "CL3",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "G4(kg)",
+        "rong": 65.0,
+        "truong": "CL4",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "G5(kg)",
+        "rong": 65.0,
+        "truong": "CL5",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "P.Gia 1(kg)",
+        "rong": 80.0,
+        "truong": "PhuGia",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "P.Gia 2(kg)",
+        "rong": 80.0,
+        "truong": "PhuGia2",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "Nhựa(kg)",
+        "rong": 80.0,
+        "truong": "Nhua",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "KL mẻ(kg)",
+        "rong": 80.0,
+        "truong": "Vol",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "State",
+        "rong": 60.0,
+        "truong": "State",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "NĐTS(*C)",
+        "rong": 80.0,
+        "truong": "NDTS",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "NĐHB(*C)",
+        "rong": 80.0,
+        "truong": "NDHB",
+        "dinhDang": ""
+      },
+      {
+        "tieuDe": "NĐNH(*C)",
+        "rong": 80.0,
+        "truong": "NDNH",
+        "dinhDang": ""
+      }
+    ]
+  },
+  "phienBan": 1,
+  "taoLuc": "2026-11-28 22:48:56",
+  "rong": 1920,
+  "cao": 1010,
+  "tiLe": 1.0,
+  "nen": "nen.png",
+  "phanTu": [
+    {
+      "ten": "XA_CL",
+      "loai": "hien",
+      "khung": [
+        392.0,
+        311.0,
+        16.0,
+        11.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/XA_CL__1.png",
+          "o": [
+            383.0,
+            302.0,
+            34.0,
+            28.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "Xa_PHUGIA",
+      "loai": "hien",
+      "khung": [
+        132.0,
+        311.0,
+        16.0,
+        11.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/Xa_PHUGIA__1.png",
+          "o": [
+            124.0,
+            302.0,
+            32.0,
+            28.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "Xa_PHUGIA2",
+      "loai": "hien",
+      "khung": [
+        192.0,
+        311.0,
+        16.0,
+        11.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/Xa_PHUGIA2__1.png",
+          "o": [
+            184.0,
+            302.0,
+            32.0,
+            28.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "LocBui",
+      "loai": "hien",
+      "khung": [
+        907.0,
+        200.0,
+        55.0,
+        32.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/LocBui__1.png",
+          "o": [
+            902.0,
+            200.0,
+            62.0,
+            38.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "daudottangsay",
+      "loai": "hien",
+      "khung": [
+        787.0,
+        312.0,
+        207.0,
+        51.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/daudottangsay__1.png",
+          "o": [
+            787.0,
+            312.0,
+            180.0,
+            51.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CL1",
+      "loai": "hien",
+      "khung": [
+        1075.0,
+        67.0,
+        45.0,
+        9.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CL1__1.png",
+          "o": [
+            1075.0,
+            67.0,
+            45.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CL2",
+      "loai": "hien",
+      "khung": [
+        993.0,
+        67.0,
+        46.0,
+        9.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CL2__1.png",
+          "o": [
+            993.0,
+            67.0,
+            46.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CL3",
+      "loai": "hien",
+      "khung": [
+        911.0,
+        67.0,
+        46.0,
+        9.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CL3__1.png",
+          "o": [
+            911.0,
+            67.0,
+            46.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CL4",
+      "loai": "hien",
+      "khung": [
+        828.0,
+        67.0,
+        46.0,
+        9.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CL4__1.png",
+          "o": [
+            828.0,
+            67.0,
+            46.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CL5",
+      "loai": "hien",
+      "khung": [
+        746.0,
+        67.0,
+        46.0,
+        9.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CL5__1.png",
+          "o": [
+            746.0,
+            67.0,
+            46.0,
+            9.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "NKhi",
+      "loai": "hien",
+      "khung": [
+        658.0,
+        578.0,
+        88.0,
+        22.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/NKhi__1.png",
+          "o": [
+            655.0,
+            577.0,
+            91.0,
+            26.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "NenKhi2",
+      "loai": "hien",
+      "khung": [
+        728.0,
+        584.0,
+        11.0,
+        11.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/NenKhi2__1.png",
+          "o": [
+            728.0,
+            584.0,
+            11.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CoiTron.GridCuaMo",
+      "loai": "hien",
+      "khung": [
+        421.0,
+        469.0,
+        10.0,
+        10.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CoiTron_GridCuaMo__1.png",
+          "o": [
+            415.0,
+            463.0,
+            22.0,
+            22.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CoiTron.GridCuaDong",
+      "loai": "hien",
+      "khung": [
+        369.0,
+        469.0,
+        10.0,
+        10.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CoiTron_GridCuaDong__1.png",
+          "o": [
+            363.0,
+            463.0,
+            22.0,
+            22.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CoiTron.lblXaHet",
+      "loai": "hien",
+      "khung": [
+        392.0,
+        469.0,
+        16.0,
+        10.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CoiTron_lblXaHet__1.png",
+          "o": [
+            385.0,
+            461.0,
+            30.0,
+            26.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "QuatGio",
+      "loai": "den",
+      "khung": [
+        784.0,
+        243.0,
+        13.0,
+        13.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/QuatGio__1.png",
+          "o": [
+            785.0,
+            244.0,
+            11.0,
+            11.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "Sang",
+      "loai": "den",
+      "khung": [
+        370.0,
+        19.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/Sang__1.png",
+          "o": [
+            372.0,
+            21.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "BGN",
+      "loai": "den",
+      "khung": [
+        668.0,
+        13.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/BGN__1.png",
+          "o": [
+            670.0,
+            15.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "QuayTangSay",
+      "loai": "den",
+      "khung": [
+        972.0,
+        352.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/QuayTangSay__1.png",
+          "o": [
+            974.0,
+            354.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "BGPG",
+      "loai": "den",
+      "khung": [
+        27.0,
+        44.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/BGPG__1.png",
+          "o": [
+            29.0,
+            46.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CapPG",
+      "loai": "den",
+      "khung": [
+        32.0,
+        510.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CapPG__1.png",
+          "o": [
+            34.0,
+            512.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "DenBaoCheDoThai",
+      "loai": "den",
+      "khung": [
+        96.0,
+        622.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/DenBaoCheDoThai__1.png",
+          "o": [
+            98.0,
+            624.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "VanCapPG2",
+      "loai": "den",
+      "khung": [
+        127.0,
+        40.0,
+        19.0,
+        19.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/VanCapPG2__1.png",
+          "o": [
+            129.0,
+            42.0,
+            15.0,
+            15.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "QuatCapPhuGia2",
+      "loai": "den",
+      "khung": [
+        158.0,
+        40.0,
+        19.0,
+        19.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/QuatCapPhuGia2__1.png",
+          "o": [
+            160.0,
+            42.0,
+            15.0,
+            15.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "PG2_empty",
+      "loai": "den",
+      "khung": [
+        191.0,
+        40.0,
+        19.0,
+        19.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/PG2_empty__1.png",
+          "o": [
+            193.0,
+            42.0,
+            15.0,
+            15.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "ModeTron",
+      "loai": "den",
+      "khung": [
+        96.0,
+        572.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/ModeTron__1.png",
+          "o": [
+            98.0,
+            574.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "ModeXa",
+      "loai": "den",
+      "khung": [
+        96.0,
+        597.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/ModeXa__1.png",
+          "o": [
+            98.0,
+            599.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CoiTron.ThungTronDay",
+      "loai": "den",
+      "khung": [
+        512.0,
+        376.0,
+        14.0,
+        14.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CoiTron_ThungTronDay__1.png",
+          "o": [
+            513.0,
+            377.0,
+            12.0,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "ModeCan",
+      "loai": "den",
+      "khung": [
+        96.0,
+        548.0,
+        21.0,
+        21.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/ModeCan__1.png",
+          "o": [
+            98.0,
+            550.0,
+            17.0,
+            17.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "DenNhapNhayBowmTuoiNhua2",
+      "loai": "nhay",
+      "khung": [
+        610.0,
+        309.0,
+        15.0,
+        15.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/DenNhapNhayBowmTuoiNhua2__1.png",
+          "o": [
+            611.0,
+            310.0,
+            12.0,
+            12.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "BTX",
+      "loai": "chay",
+      "khung": [
+        1065.0,
+        116.0,
+        53.0,
+        192.0
+      ],
+      "anh": {}
+    },
+    {
+      "ten": "BTN",
+      "loai": "chay",
+      "khung": [
+        704.0,
+        84.0,
+        411.0,
+        55.0
+      ],
+      "anh": {}
+    },
+    {
+      "ten": "CoiTron",
+      "loai": "chay",
+      "khung": [
+        205.0,
+        334.0,
+        374.0,
+        163.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CoiTron__1.png",
+          "o": [
+            344.0,
+            344.0,
+            117.0,
+            96.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CNhua",
+      "loai": "chay",
+      "khung": [
+        840.0,
+        500.0,
+        20.0,
+        25.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CNhua__1.png",
+          "o": [
+            841.0,
+            500.0,
+            18.0,
+            24.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "KetNoiIcon",
+      "loai": "ketnoi",
+      "khung": [
+        1703.0,
+        9.0,
+        46.0,
+        30.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/KetNoiIcon__1.png",
+          "o": [
+            1695.0,
+            11.0,
+            53.0,
+            26.0
+          ]
+        },
+        "2": {
+          "tep": "anh/KetNoiIcon__2.png",
+          "o": [
+            1695.0,
+            11.0,
+            53.0,
+            26.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL1.CAN",
+      "loai": "hien",
+      "khung": [
+        502.0,
+        160.0,
+        37.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL1_CAN__1.png",
+          "o": [
+            502.0,
+            160.0,
+            37.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL1.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        497.0,
+        112.0,
+        47.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL1_BAOTRAN__1.png",
+          "o": [
+            497.0,
+            112.0,
+            47.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL1.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        503.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL1_proMucCan__1.png",
+          "o": [
+            503.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL1.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        511.0,
+        169.0,
+        27.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL1_proHienThiCan__1.png",
+          "o": [
+            511.0,
+            169.0,
+            27.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL1.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        496.0,
+        120.0,
+        49.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL1.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        496.0,
+        135.0,
+        49.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL1.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        495.0,
+        242.0,
+        51.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL2.CAN",
+      "loai": "hien",
+      "khung": [
+        442.0,
+        160.0,
+        37.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL2_CAN__1.png",
+          "o": [
+            442.0,
+            160.0,
+            37.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL2.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        437.0,
+        112.0,
+        47.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL2_BAOTRAN__1.png",
+          "o": [
+            437.0,
+            112.0,
+            47.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL2.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        443.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL2_proMucCan__1.png",
+          "o": [
+            443.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL2.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        451.0,
+        169.0,
+        27.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL2_proHienThiCan__1.png",
+          "o": [
+            451.0,
+            169.0,
+            27.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL2.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        436.0,
+        120.0,
+        49.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL2.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        436.0,
+        135.0,
+        49.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL2.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        435.0,
+        242.0,
+        51.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL3.CAN",
+      "loai": "hien",
+      "khung": [
+        382.0,
+        160.0,
+        36.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL3_CAN__1.png",
+          "o": [
+            382.0,
+            160.0,
+            36.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL3.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        377.0,
+        112.0,
+        46.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL3_BAOTRAN__1.png",
+          "o": [
+            377.0,
+            112.0,
+            46.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL3.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        383.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL3_proMucCan__1.png",
+          "o": [
+            383.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL3.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        391.0,
+        169.0,
+        26.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL3_proHienThiCan__1.png",
+          "o": [
+            391.0,
+            169.0,
+            26.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL3.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        376.0,
+        120.0,
+        48.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL3.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        376.0,
+        135.0,
+        48.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL3.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        375.0,
+        242.0,
+        50.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL4.CAN",
+      "loai": "hien",
+      "khung": [
+        322.0,
+        160.0,
+        36.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL4_CAN__1.png",
+          "o": [
+            322.0,
+            160.0,
+            36.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL4.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        317.0,
+        112.0,
+        46.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL4_BAOTRAN__1.png",
+          "o": [
+            317.0,
+            112.0,
+            46.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL4.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        323.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL4_proMucCan__1.png",
+          "o": [
+            323.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL4.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        331.0,
+        169.0,
+        26.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL4_proHienThiCan__1.png",
+          "o": [
+            331.0,
+            169.0,
+            26.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL4.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        316.0,
+        120.0,
+        48.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL4.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        316.0,
+        135.0,
+        48.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL4.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        315.0,
+        242.0,
+        50.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL5.CAN",
+      "loai": "hien",
+      "khung": [
+        262.0,
+        160.0,
+        36.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL5_CAN__1.png",
+          "o": [
+            262.0,
+            160.0,
+            36.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL5.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        257.0,
+        112.0,
+        46.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL5_BAOTRAN__1.png",
+          "o": [
+            257.0,
+            112.0,
+            46.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanCL5.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        263.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL5_proMucCan__1.png",
+          "o": [
+            263.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL5.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        271.0,
+        169.0,
+        26.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanCL5_proHienThiCan__1.png",
+          "o": [
+            271.0,
+            169.0,
+            26.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanCL5.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        256.0,
+        120.0,
+        48.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL5.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        256.0,
+        135.0,
+        48.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanCL5.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        255.0,
+        242.0,
+        50.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA.CAN",
+      "loai": "hien",
+      "khung": [
+        122.0,
+        160.0,
+        35.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA_CAN__1.png",
+          "o": [
+            122.0,
+            160.0,
+            35.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        117.0,
+        112.0,
+        45.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA_BAOTRAN__1.png",
+          "o": [
+            117.0,
+            112.0,
+            45.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        123.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA_proMucCan__1.png",
+          "o": [
+            123.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanPHUGIA.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        131.0,
+        169.0,
+        25.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA_proHienThiCan__1.png",
+          "o": [
+            131.0,
+            169.0,
+            25.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanPHUGIA.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        116.0,
+        120.0,
+        47.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        116.0,
+        135.0,
+        47.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        115.0,
+        242.0,
+        49.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA2.CAN",
+      "loai": "hien",
+      "khung": [
+        183.0,
+        160.0,
+        36.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA2_CAN__1.png",
+          "o": [
+            183.0,
+            160.0,
+            36.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA2.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        178.0,
+        112.0,
+        46.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA2_BAOTRAN__1.png",
+          "o": [
+            178.0,
+            112.0,
+            46.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA2.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        184.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA2_proMucCan__1.png",
+          "o": [
+            184.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanPHUGIA2.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        192.0,
+        169.0,
+        26.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanPHUGIA2_proHienThiCan__1.png",
+          "o": [
+            192.0,
+            169.0,
+            26.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanPHUGIA2.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        177.0,
+        120.0,
+        48.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA2.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        177.0,
+        135.0,
+        48.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanPHUGIA2.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        176.0,
+        242.0,
+        50.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanNHUA.CAN",
+      "loai": "hien",
+      "khung": [
+        581.0,
+        160.0,
+        35.0,
+        8.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanNHUA_CAN__1.png",
+          "o": [
+            581.0,
+            160.0,
+            35.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanNHUA.BAOTRAN",
+      "loai": "hien",
+      "khung": [
+        576.0,
+        112.0,
+        45.0,
+        6.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanNHUA_BAOTRAN__1.png",
+          "o": [
+            576.0,
+            112.0,
+            45.0,
+            6.0
+          ]
+        }
+      }
+    },
+    {
+      "ten": "CotCanNHUA.proMucCan",
+      "loai": "thanh",
+      "khung": [
+        582.0,
+        169.0,
+        7.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanNHUA_proMucCan__1.png",
+          "o": [
+            582.0,
+            169.0,
+            7.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanNHUA.proHienThiCan",
+      "loai": "thanh",
+      "khung": [
+        590.0,
+        169.0,
+        25.0,
+        68.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CotCanNHUA_proHienThiCan__1.png",
+          "o": [
+            590.0,
+            169.0,
+            25.0,
+            68.0
+          ]
+        }
+      },
+      "huong": "len"
+    },
+    {
+      "ten": "CotCanNHUA.lblMucCan",
+      "loai": "chu",
+      "khung": [
+        575.0,
+        120.0,
+        47.0,
+        15.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 11.5,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanNHUA.lblHienThiCan",
+      "loai": "chu",
+      "khung": [
+        575.0,
+        135.0,
+        47.0,
+        18.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CotCanNHUA.lblDinhMuc",
+      "loai": "chu",
+      "khung": [
+        574.0,
+        242.0,
+        49.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 12.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111418",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "KhoiLuongDaTron",
+      "loai": "chu",
+      "khung": [
+        361.0,
+        555.0,
+        80.0,
+        28.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "SoMeDaTron",
+      "loai": "chu",
+      "khung": [
+        367.0,
+        499.0,
+        69.0,
+        28.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 18.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "CongSuatDauDot",
+      "loai": "chu",
+      "khung": [
+        710.0,
+        294.0,
+        76.0,
+        19.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "NhietDoTangSay",
+      "loai": "chu",
+      "khung": [
+        753.0,
+        373.0,
+        93.0,
+        19.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "NhietDoHotBin",
+      "loai": "chu",
+      "khung": [
+        449.0,
+        19.0,
+        76.0,
+        19.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "NhietDoNhua",
+      "loai": "chu",
+      "khung": [
+        762.0,
+        488.0,
+        76.0,
+        19.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "NhietDoBuongLoc",
+      "loai": "chu",
+      "khung": [
+        864.0,
+        126.0,
+        76.0,
+        19.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "CSBT1",
+      "loai": "chu",
+      "khung": [
+        1063.0,
+        19.0,
+        70.0,
+        23.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 16.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "CSBT2",
+      "loai": "chu",
+      "khung": [
+        982.0,
+        19.0,
+        70.0,
+        23.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 16.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "CSBT3",
+      "loai": "chu",
+      "khung": [
+        897.0,
+        19.0,
+        69.0,
+        23.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 16.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "CSBT4",
+      "loai": "chu",
+      "khung": [
+        815.0,
+        19.0,
+        69.0,
+        23.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 16.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "CSBT5",
+      "loai": "chu",
+      "khung": [
+        731.0,
+        19.0,
+        69.0,
+        23.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 16.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          3.0,
+          1.0,
+          3.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "lblHienThiCanCLTong",
+      "loai": "chu",
+      "khung": [
+        344.0,
+        270.0,
+        116.0,
+        20.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 16.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "lblHienThiCanPhuGiaTong",
+      "loai": "chu",
+      "khung": [
+        112.0,
+        270.0,
+        58.0,
+        20.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#FFFFFF",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "ten": "CoiTron.lblTGNAP",
+      "loai": "chu",
+      "khung": [
+        292.0,
+        344.0,
+        46.0,
+        19.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#2F7FD8",
+        "ngang": "phai",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CoiTron.lblTGTUOI",
+      "loai": "chu",
+      "khung": [
+        446.0,
+        344.0,
+        46.0,
+        19.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#2F7FD8",
+        "ngang": "phai",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CoiTron.TGTron",
+      "loai": "chu",
+      "khung": [
+        276.0,
+        425.0,
+        48.0,
+        20.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 15.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#D93636",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "CoiTron.TGXa",
+      "loai": "chu",
+      "khung": [
+        474.0,
+        425.0,
+        48.0,
+        20.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 15.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#D93636",
+        "ngang": "giua",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "lblTrangThai",
+      "loai": "chu",
+      "khung": [
+        1753.0,
+        9.0,
+        164.0,
+        30.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "lblBienSoXe",
+      "loai": "chu",
+      "khung": [
+        374.0,
+        604.0,
+        50.0,
+        11.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 10.0,
+        "dam": 700,
+        "nghieng": false,
+        "mau": "#0F0E0D",
+        "ngang": "giua",
+        "doc": "tren",
+        "dem": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "LblDateTime",
+      "loai": "chu",
+      "khung": [
+        1695.0,
+        986.0,
+        8.0,
+        17.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 13.0,
+        "dam": 600,
+        "nghieng": false,
+        "mau": "#4B5563",
+        "ngang": "trai",
+        "doc": "tren",
+        "dem": [
+          6.0,
+          0.0,
+          2.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "ten": "txtKhoiLuongMeTron",
+      "loai": "chu",
+      "khung": [
+        1703.0,
+        179.0,
+        100.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtSoMeDat",
+      "loai": "chu",
+      "khung": [
+        1816.0,
+        179.0,
+        100.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtTGNap",
+      "loai": "chu",
+      "khung": [
+        1703.0,
+        225.0,
+        100.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtTGTuoi",
+      "loai": "chu",
+      "khung": [
+        1816.0,
+        225.0,
+        100.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtTGTron",
+      "loai": "chu",
+      "khung": [
+        1703.0,
+        271.0,
+        100.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtTGXa",
+      "loai": "chu",
+      "khung": [
+        1816.0,
+        271.0,
+        100.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtBienSo",
+      "loai": "chu",
+      "khung": [
+        1697.0,
+        316.0,
+        220.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtVanHanh",
+      "loai": "chu",
+      "khung": [
+        1697.0,
+        362.0,
+        220.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtGiamSat",
+      "loai": "chu",
+      "khung": [
+        1697.0,
+        407.0,
+        220.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtKhachHang",
+      "loai": "chu",
+      "khung": [
+        1697.0,
+        492.0,
+        220.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtDiaChi",
+      "loai": "chu",
+      "khung": [
+        1697.0,
+        534.0,
+        220.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtDienThoai",
+      "loai": "chu",
+      "khung": [
+        1697.0,
+        580.0,
+        220.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "ten": "txtCongTrinh",
+      "loai": "chu",
+      "khung": [
+        1697.0,
+        626.0,
+        220.0,
+        24.0
+      ],
+      "chu": {
+        "phong": "Segoe UI",
+        "co": 14.0,
+        "dam": 400,
+        "nghieng": false,
+        "mau": "#111111",
+        "ngang": "trai",
+        "doc": "giua",
+        "dem": [
+          7.0,
+          2.0,
+          7.0,
+          2.0
+        ]
+      }
+    }
+  ]
+}
