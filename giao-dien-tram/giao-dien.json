@@ -1,6 +1,6 @@
 {
   "phienBan": 1,
-  "taoLuc": "2026-11-28 23:57:26",
+  "taoLuc": "2026-11-29 00:20:37",
   "rong": 1694.0,
   "cao": 661.0,
   "tiLe": 1.0,
@@ -671,10 +671,10 @@
         "1": {
           "tep": "anh/CoiTron__1.png",
           "o": [
+            372.0,
             344.0,
-            344.0,
-            117.0,
-            96.0
+            56.0,
+            18.0
           ]
         }
       }
@@ -699,6 +699,50 @@
           ]
         }
       }
+    },
+    {
+      "ten": "CoiTron.QuatQuay1",
+      "loai": "quay",
+      "khung": [
+        344.0,
+        383.0,
+        58.0,
+        58.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CoiTron_QuatQuay1__1.png",
+          "o": [
+            344.0,
+            383.0,
+            58.0,
+            58.0
+          ]
+        }
+      },
+      "theo": "CoiTron"
+    },
+    {
+      "ten": "CoiTron.QuatQuay2",
+      "loai": "quay",
+      "khung": [
+        404.0,
+        383.0,
+        58.0,
+        58.0
+      ],
+      "anh": {
+        "1": {
+          "tep": "anh/CoiTron_QuatQuay2__1.png",
+          "o": [
+            404.0,
+            383.0,
+            58.0,
+            58.0
+          ]
+        }
+      },
+      "theo": "CoiTron"
     },
     {
       "ten": "CotCanCL1.CAN",
